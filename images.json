@@ -2,6 +2,11 @@
   "version": 1,
   "images": [
     {
+      "name": "deadtrigger",
+      "file": "deadtrigger.png",
+      "url": "https://raw.githubusercontent.com/truongliu75-sketch/KMP-updates/main/covers/deadtrigger.png"
+    },
+    {
       "name": "youtube",
       "file": "youtube.png",
       "url": "https://raw.githubusercontent.com/truongliu75-sketch/KMP-updates/main/covers/youtube.png"
